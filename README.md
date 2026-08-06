@@ -29,6 +29,34 @@ The primary objectives of this home lab were to:
 
 ---
 
+# Project Screenshots
+
+## Microsoft Sentinel Deployment
+
+<img width="1366" height="768" alt="Sentinel-overview" src="https://github.com/user-attachments/assets/69fc74dc-faf4-48e5-86a2-f7797ead79bd" />
+
+
+## Analytics Rule and Detection Engineering
+
+<img width="1366" height="768" alt="Analytics Rule" src="https://github.com/user-attachments/assets/ee89f027-90a9-4053-b238-9d042daa1453" />
+
+
+## Incident Investigation
+
+<img width="1366" height="768" alt="Incident Investigation" src="https://github.com/user-attachments/assets/07897245-c7b6-42ec-96ae-f6bc7fd32965" />
+
+
+## KQL Threat Hunting
+
+<img width="1366" height="768" alt="KQL-Investigation" src="https://github.com/user-attachments/assets/aa89a9df-82bc-4c21-a0e4-a67a2000de2d" />
+
+
+## Microsoft Defender XDR Investigation
+
+<img width="1366" height="768" alt="Threat Analytics" src="https://github.com/user-attachments/assets/40628aa5-2e2e-452f-a056-4f36ff0aabd6" />
+
+
+
 # Lab Architecture
 
 ```
